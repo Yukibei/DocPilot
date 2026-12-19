@@ -8,9 +8,9 @@
 
 ## 产品预览
 
-[![文档管理与分类导入](assets/screenshots/Docpilot-index.png)](assets/videos/Docpilot.mp4)
+[![文档管理与分类导入](assets/screenshots/Docpilot-index.png)](https://raw.githubusercontent.com/Yukibei/DocPilot/main/assets/videos/Docpilot.mp4)
 
-**[查看演示视频](assets/videos/Docpilot.mp4)** · [直接打开或下载 MP4（约 18 MB）](https://raw.githubusercontent.com/Yukibei/DocPilot/main/assets/videos/Docpilot.mp4)
+点击封面或[下载演示视频（MP4，约 18 MB）](https://raw.githubusercontent.com/Yukibei/DocPilot/main/assets/videos/Docpilot.mp4)
 
 | 知识库 · 逐条查看证据与复用限制 | 文档编辑器 · 对照引用与待补内容 |
 | :---: | :---: |
