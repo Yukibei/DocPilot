@@ -1,0 +1,37 @@
+.module-hub-page { width: 100%; max-width: 1320px; margin: 0 auto; padding: 38px 42px 54px; color: #173044; }
+.module-hub-hero { display: grid; grid-template-columns: 72px minmax(0, 1fr) max-content; align-items: center; gap: 22px; padding: 28px; border: 1px solid #d6d1c7; border-radius: 12px; background: #fbfaf6; box-shadow: 0 12px 34px rgba(36,42,40,.06); }
+.module-hub-icon { width: 72px; height: 72px; display: grid; place-items: center; color: #c45f2d; border: 1px solid #e4b99f; border-radius: 10px; background: #fff2e8; font-size: 30px; }
+.module-hub-hero span, .module-hub-columns header span { color: #b45427; font: 700 9px/1.2 "Cascadia Mono", monospace; letter-spacing: .16em; }
+.module-hub-hero h1 { margin: 8px 0 7px; font: 700 31px/1.1 Georgia, "Songti SC", serif; }
+.module-hub-hero p { max-width: 720px; margin: 0; color: #6e7774; font-size: 12px; line-height: 1.8; }
+.module-hub-hero > a { display: inline-flex; align-items: center; gap: 9px; height: 40px; padding: 0 15px; color: #fff; border-radius: 8px; background: #173044; font-size: 11px; font-weight: 700; text-decoration: none; }
+.module-hub-status { display: flex; align-items: center; gap: 12px; margin: 18px 0; padding: 13px 17px; color: #2f694d; border: 1px solid #bcd7c8; border-radius: 8px; background: #eef7f1; }
+.module-hub-status > .anticon { font-size: 18px; }
+.module-hub-status span { display: grid; gap: 3px; }
+.module-hub-status b { font-size: 11px; }
+.module-hub-status small { color: #6c8176; font-size: 9px; }
+.module-hub-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.module-hub-columns article { padding: 22px; border: 1px solid #d5d1c8; border-radius: 10px; background: #fbfaf6; }
+.module-hub-columns article.is-planned { background: #eae8e2; }
+.module-hub-columns header { display: flex; align-items: center; gap: 12px; padding-bottom: 14px; border-bottom: 1px solid #d8d4ca; }
+.module-hub-columns header > .anticon { color: #c45f2d; font-size: 21px; }
+.module-hub-columns h2 { margin: 4px 0 0; font: 700 17px/1.2 Georgia, "Songti SC", serif; }
+.module-hub-columns ol { margin: 0; padding: 0; list-style: none; }
+.module-hub-columns li { min-height: 54px; display: flex; align-items: center; gap: 14px; border-bottom: 1px solid #e1ded6; }
+.module-hub-columns li:last-child { border-bottom: 0; }
+.module-hub-columns li b { color: #c45f2d; font: 700 10px/1 "Cascadia Mono", monospace; }
+.module-hub-columns li span { color: #3e525f; font-size: 12px; }
+
+@media (max-width: 850px) { .module-hub-page { padding: 24px 18px 40px; } .module-hub-hero { grid-template-columns: 58px 1fr; } .module-hub-icon { width: 58px; height: 58px; } .module-hub-hero > a { grid-column: 1 / -1; justify-content: center; } .module-hub-columns { grid-template-columns: 1fr; } }
+
+.module-hub-page { color: #1d1d1f; background: #f5f5f7; font-family: inherit; }
+.module-hub-hero, .module-hub-columns article { border-color: #dedee3; background: #fff; }
+.module-hub-icon, .module-hub-columns header > .anticon, .module-hub-hero span, .module-hub-columns header span, .module-hub-columns li b { color: #007aff; }
+.module-hub-hero h1, .module-hub-columns h2 { font-family: inherit; }
+.module-hub-hero p, .module-hub-status small { color: #6e6e73; }
+.module-hub-hero > a { color: #fff; background: #007aff; }
+.module-hub-status { color: #248a3d; border-color: #b8dfc0; background: #eef9f0; }
+.module-hub-status b { color: #248a3d; }
+.module-hub-columns article.is-planned { background: #f2f2f7; }
+.module-hub-columns li { border-bottom-color: #ececf0; }
+.module-hub-columns li span { color: #54545a; }

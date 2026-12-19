@@ -1,0 +1,82 @@
+.document-management-page { width: 100%; max-width: 1480px; margin: 0 auto; padding: 34px 38px 52px; color: #173044; }
+.document-management-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; padding-bottom: 24px; border-bottom: 1px solid #d6d2ca; }
+.module-kicker { color: #b45427; font: 700 10px/1.2 "Cascadia Mono", monospace; letter-spacing: .16em; }
+.document-management-hero h1 { margin: 10px 0 7px; font-family: Georgia, "Songti SC", serif; font-size: 36px; line-height: 1.08; letter-spacing: -.03em; }
+.document-management-hero p { margin: 0; color: #6d7674; font-size: 13px; }
+.document-primary-action { height: 42px; display: inline-flex; align-items: center; gap: 8px; padding: 0 18px; color: #fff; border: 0; border-radius: 8px; background: #c45f2d; box-shadow: 0 8px 22px rgba(151,70,30,.2); font-weight: 700; cursor: pointer; }
+.document-primary-action:hover { background: #a94d23; }
+.document-flow { display: grid; grid-template-columns: 1fr auto 1fr auto 1fr; align-items: center; gap: 18px; margin: 24px 0 30px; padding: 17px 20px; border: 1px solid #d7d3ca; border-radius: 10px; background: #faf9f5; }
+.document-flow > div { display: flex; align-items: center; gap: 13px; }
+.document-flow > div > b { color: #d06b38; font: 700 22px/1 Georgia, serif; }
+.document-flow span { display: grid; gap: 3px; }
+.document-flow strong { font-size: 12px; }
+.document-flow small { color: #7c8480; font-size: 10px; }
+.document-flow > i { color: #a7aaa5; font-size: 12px; }
+.document-type-section > header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 14px; }
+.document-type-section > header span, .document-existing-tools > div > span { color: #b45427; font-size: 10px; font-weight: 800; letter-spacing: .14em; }
+.document-type-section h2, .document-existing-tools h2 { margin: 5px 0 0; font: 700 20px/1.2 Georgia, "Songti SC", serif; }
+.document-type-section > header small { color: #858a86; font-size: 10px; }
+.document-type-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
+.document-type-card { position: relative; min-height: 178px; display: grid; grid-template-columns: 44px minmax(0, 1fr); align-content: start; gap: 14px; padding: 19px; overflow: hidden; color: #173044; border: 1px solid #d5d1c8; border-radius: 10px; background: #fbfaf6; text-align: left; cursor: pointer; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+.document-type-card::after { position: absolute; right: -36px; bottom: -50px; width: 120px; height: 120px; border: 1px solid rgba(196,95,45,.14); border-radius: 50%; content: ""; }
+.document-type-card:hover { border-color: #c47c58; box-shadow: 0 14px 30px rgba(43,51,49,.09); transform: translateY(-2px); }
+.document-type-card.is-pending { color: #5e6868; background: #f0efeb; }
+.document-card-index { position: absolute; top: 13px; right: 15px; color: #b8b5ae; font: 700 10px/1 "Cascadia Mono", monospace; }
+.document-card-icon { width: 44px; height: 44px; display: grid; place-items: center; color: #c45f2d; border: 1px solid #e4bba4; border-radius: 8px; background: #fff7f0; font-size: 20px; }
+.document-card-copy { min-width: 0; display: grid; gap: 7px; }
+.document-card-copy b { font-size: 15px; }
+.document-card-copy small { color: #727b78; font-size: 11px; }
+.document-card-copy em { margin-top: 5px; color: #946047; font-size: 10px; font-style: normal; line-height: 1.5; }
+.document-card-state { position: absolute; left: 19px; bottom: 16px; padding: 3px 8px; color: #a54f27; border: 1px solid #e8bea7; border-radius: 999px; background: #fff3ea; font-size: 9px; font-weight: 700; }
+.is-pending .document-card-state { color: #747c78; border-color: #cfd1cc; background: #e8e9e5; }
+.document-existing-tools { display: grid; grid-template-columns: minmax(260px, 1fr) repeat(3, max-content); align-items: center; gap: 10px; margin-top: 24px; padding: 18px 20px; border-left: 3px solid #c45f2d; background: #e9e7e1; }
+.document-existing-tools p { margin: 7px 0 0; color: #717a77; font-size: 11px; }
+.document-existing-tools a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 12px; color: #28475b; border: 1px solid #c9c8c2; border-radius: 7px; background: #f8f7f3; font-size: 11px; font-weight: 650; text-decoration: none; }
+
+@media (max-width: 1050px) { .document-type-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .document-existing-tools { grid-template-columns: 1fr; align-items: stretch; } }
+@media (max-width: 720px) { .document-management-page { padding: 24px 18px 40px; } .document-management-hero { align-items: flex-start; flex-direction: column; } .document-flow { grid-template-columns: 1fr; } .document-flow > i { display: none; } .document-type-cards { grid-template-columns: 1fr; } }
+
+/* 沿用原有企业蓝白视觉，不改变项目既有色彩语言。 */
+.document-management-page { color: #1d1d1f; background: #f5f5f7; font-family: inherit; }
+.document-management-hero, .document-flow, .document-type-card { border-color: #dedee3; background: #fff; }
+.document-management-hero h1, .document-type-section h2, .document-existing-tools h2 { font-family: inherit; }
+.module-kicker, .document-type-section > header span, .document-existing-tools > div > span, .document-flow > div > b { color: #007aff; }
+.document-management-hero p, .document-flow small, .document-type-section > header small, .document-existing-tools p { color: #6e6e73; }
+.document-primary-action { background: #007aff; box-shadow: 0 6px 16px rgba(0,122,255,.18); }
+.document-primary-action:hover { background: #006ee6; }
+.document-card-icon { color: #007aff; border-color: #c4ddff; background: #eaf3ff; }
+.document-type-card:hover { border-color: #9fc9ff; box-shadow: 0 8px 18px rgba(0,74,173,.09); }
+.document-type-card.is-pending { color: #6e6e73; background: #f2f2f7; }
+.document-card-copy small { color: #6e6e73; }
+.document-card-copy em { color: #6e6e73; }
+.document-card-state { color: #005ecb; border-color: #c4ddff; background: #eaf3ff; }
+.is-pending .document-card-state { color: #6e6e73; border-color: #dedee3; background: #f2f2f7; }
+.document-existing-tools { border-left-color: #007aff; background: #f2f2f7; }
+.document-existing-tools a { color: #005ecb; border-color: #dedee3; background: #fff; }
+
+/* 与现有工作台页面保持同一版式密度。 */
+.document-management-page { max-width: 1500px; padding: 28px 30px 40px; }
+.document-management-hero { align-items: flex-end; padding: 0 0 18px; margin-bottom: 18px; border: 0; background: transparent; }
+.document-management-hero h1 { margin: 6px 0 5px; font-size: 28px; line-height: 1.2; }
+.document-management-hero p { font-size: 12px; }
+.document-flow { margin: 0 0 22px; padding: 14px 16px; }
+.document-type-card { min-height: 156px; padding: 16px; }
+.document-card-state { left: 16px; bottom: 13px; }
+.document-existing-tools { margin-top: 20px; padding: 15px 16px; }
+.document-type-card::after { display: none; }
+.document-source-panel { margin-top: 20px; padding: 16px; border: 1px solid #dedee3; border-radius: 8px; background: #fff; }
+.document-source-panel > header { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; padding-bottom: 12px; border-bottom: 1px solid #ececf0; }
+.document-source-panel > header span { color: #007aff; font-size: 10px; font-weight: 700; }
+.document-source-panel h2 { margin: 5px 0 0; font-size: 16px; }
+.document-source-panel > header small { color: #8e8e93; font-size: 10px; }
+.document-source-list { display: grid; gap: 0; }
+.document-source-list article { display: grid; grid-template-columns: minmax(0, 1fr) 100px max-content; align-items: center; gap: 12px; min-height: 52px; border-bottom: 1px solid #ececf0; }
+.document-source-list article:last-child { border-bottom: 0; }
+.document-source-list article > div { min-width: 0; display: grid; gap: 3px; }
+.document-source-list b { overflow: hidden; color: #3a3a3c; font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.document-source-list small { color: #8e8e93; font-size: 9px; }
+.document-source-list article > strong { color: #1d1d1f; font-size: 14px; }
+.document-source-list article > strong small { margin-left: 3px; font-weight: 400; }
+.document-source-list a { display: inline-flex; align-items: center; gap: 6px; color: #005ecb; font-size: 10px; text-decoration: none; }
+.document-source-empty { margin: 15px 0 2px; color: #8e8e93; font-size: 11px; }
+.document-management-page .module-kicker { letter-spacing: 0; }

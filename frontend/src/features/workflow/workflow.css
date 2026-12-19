@@ -1,0 +1,20 @@
+.module-kicker { color: #007aff; font-size: 10px; font-weight: 700; line-height: 1.2; letter-spacing: 0; }
+.module-process { display: flex; align-items: stretch; min-width: 0; margin: 0 0 22px; padding: 13px 16px; border: 1px solid #dedee3; border-radius: 8px; background: #fff; }
+.module-process-step { min-width: 0; display: flex; align-items: center; flex: 1 1 0; gap: 9px; color: #8e8e93; }
+.module-process-index { width: 28px; height: 28px; display: grid; place-items: center; flex: 0 0 auto; color: #8e8e93; border: 1px solid #c7c7cc; border-radius: 50%; background: #fff; font-size: 9px; font-weight: 700; }
+.module-process-copy { min-width: 0; display: grid; gap: 3px; }
+.module-process-copy b, .module-process-copy small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.module-process-copy b { color: #54545a; font-size: 11px; }
+.module-process-copy small { color: #8e8e93; font-size: 9px; }
+.module-process-arrow { margin: 0 12px; color: #c7c7cc; font-size: 11px; }
+.module-process-step.is-active .module-process-index { color: #fff; border-color: #007aff; background: #007aff; }
+.module-process-step.is-active .module-process-copy b { color: #005ecb; }
+.module-process-step.is-done .module-process-index { color: #007aff; border-color: #c4ddff; background: #eaf3ff; }
+.module-process-step.is-done .module-process-copy b { color: #1d1d1f; }
+.module-process-step.is-blocked .module-process-index { color: #d70015; border-color: #ffd2d2; background: #fff5f5; }
+.module-process-step.is-blocked .module-process-copy b { color: #b42318; }
+@media (max-width: 780px) {
+  .module-process { overflow-x: auto; }
+  .module-process-step { min-width: 150px; }
+  .module-process-arrow { margin-inline: 8px; }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "docpilot-frontend",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "auth-shell": "node tests/auth-shell.mjs",
+    "space-switching": "node tests/enterprise/space-switching.mjs",
+    "dashboard-shell": "node tests/enterprise/dashboard-shell.mjs",
+    "operations-pages": "node tests/enterprise/operations-pages.mjs",
+    "legacy-editor-route": "node tests/legacy-editor-route.mjs",
+    "tender-preview": "node tests/tender-preview.mjs",
+    "tender-workspace": "node tests/tender-workspace.mjs",
+    "bundle-budget": "node tests/bundle-budget.mjs"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^6.0.0",
+    "antd": "^6.5.0",
+    "docx-preview": "^0.3.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.6.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@playwright/test": "^1.53.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}
